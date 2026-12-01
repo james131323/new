@@ -1,0 +1,12 @@
+{
+  "name": "Skull King - High Seas Scorekeeper",
+  "short_name": "Skull King",
+  "description": "A pirate-themed scorekeeper for Skull King.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#081b27",
+  "theme_color": "#081b27",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
