@@ -1,6 +1,10 @@
 # Skull King — High Seas Scorekeeper
 
-A pirate-themed, installable PWA for keeping Skull King scores. Supports unlimited players and all 10 rounds, automatic bid scoring, manual bonus points, editable rounds, and a leaderboard.
+<p align="center">
+  <a href="https://james131323.github.io/new/"><strong>🚀 LAUNCH THE GAME</strong></a>
+</p>
+
+A pirate-themed, installable PWA for keeping Skull King scores. Supports unlimited players and all 10 rounds, automatic bid scoring, manual bonus points, editable rounds, a leaderboard, pirate callouts, and original shanty-style background music.
 
 ## Publish with GitHub Pages
 This repository is configured to be served from its root. In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then Save.
