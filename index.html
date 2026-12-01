@@ -31,7 +31,7 @@ function blankPlayer(name){return{name,bids:Array(10).fill(null),tricks:Array(10
 function load(){try{let s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.players))return s}catch(e){}return{round:0,players:[]}}
 function save(){localStorage.setItem(KEY,JSON.stringify(state))}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function score(p,r){let b=p.bids[r],t=p.tricks[r];if(b===null||t===null)return null;let n=r+1,base=b===0?(t===0?10*n:-10*t):(t===b?20*b:-10*Math.abs(b-t));return base+(Number(p.bonus[r])||0)}
+function score(p,r){let b=p.bids[r],t=p.tricks[r];if(b===null||t===null)return null;let n=r+1,base=b===0?(t===0?10*n:-10*n):(t===b?20*b:-10*Math.abs(b-t));return base+(Number(p.bonus[r])||0)}
 function total(p){return p.bids.reduce((sum,b,r)=>sum+(b!==null&&p.tricks[r]!==null?score(p,r):0),0)}
 function render(){let r=state.round;roundLabel.textContent='ROUND '+(r+1)+' OF 10';roundSub.textContent=(r+1)+' '+(r===0?'card':'cards')+' dealt • Make your bid';prev.disabled=r===0;next.disabled=r===9;nextBottom.disabled=r===9;prev.style.opacity=r===0?.4:1;next.style.opacity=r===9?.4:1;nextBottom.style.opacity=r===9?.4:1;progress.innerHTML=Array.from({length:10},(_,i)=>'<i class="'+(i<=r?'on':'')+'"></i>').join('');count.textContent=state.players.length+' pirates';
 if(!state.players.length)players.innerHTML='<div class="card empty"><div class="big">🏴‍☠️</div><b>Your ship needs a crew</b><p class="small">Add players to begin the voyage.</p></div>';
