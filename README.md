@@ -4,7 +4,7 @@
   <a href="https://james131323.github.io/new/"><strong>🚀 LAUNCH THE GAME</strong></a>
 </p>
 
-A pirate-themed, installable PWA for keeping Skull King scores. Supports unlimited players and all 10 rounds, automatic bid scoring, manual bonus points, editable rounds, a leaderboard, pirate callouts, and original shanty-style background music.
+A lively pirate-themed, installable PWA for keeping Skull King scores. Includes automatic per-player tally and spoken pirate callouts, an original continuous sea-shanty soundtrack, animated score reveals, a voyage progress tracker, a leaderboard, and a final winner celebration. Supports unlimited players and all 10 rounds.
 
 ## Publish with GitHub Pages
 This repository is configured to be served from its root. In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then Save.
